@@ -91,6 +91,12 @@ Model Context Protocol servers that expose the API to agents.
 
 - [candis](https://apis.io/servers/candis/candis/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Candis Agentic Access](https://apis.io/agentic-access/candis/candis-agentic-access/)
+
 #### Collections (6)
 
 Postman and Open Collection request collections.
@@ -108,6 +114,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Candis Openapi Overlay](https://apis.io/overlays/candis/candis-openapi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Candis API Rules](https://apis.io/rules/candis/candis-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -120,6 +132,12 @@ Authentication, trust centre, and vulnerability disclosure.
 The permissions the API asks for.
 
 - [Candis Scopes](https://apis.io/scopes/candis/candis-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Candis Plans Pricing](https://apis.io/plans/candis/candis-plans-pricing/)
 
 #### Rate limits (1)
 
@@ -138,24 +156,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://hilfe.candis.io/en)
 - [Changelog](https://developer.candis.io/changelog)
 - [Blog](https://www.candis.io/en/blog)
+- [Terms of service](https://www.candis.io/en/legal-notice)
 - [Privacy policy](https://www.candis.io/en/privacy-policy)
 - [GitHub](https://github.com/CandisIO)
 - [Status](https://status.candis.io)
 
 ## API Evangelist rating
 
-**Kin Score 43.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 50.8 |
-| Contract governance | 18.2 |
-| Operational transparency | 39.5 |
-| Developer ergonomics | 39.9 |
-| Access clarity | 17.1 |
+| Contract quality | 61.5 |
+| Contract governance | 31.8 |
+| Operational transparency | 45.2 |
+| Developer ergonomics | 58.9 |
+| Access clarity | 23.4 |
 
-**Agent readiness 52.3** — agent-native
+**Agent readiness 54.1** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -171,7 +190,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -180,8 +199,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/candis/](https://apis.io/providers/candis/).
 
